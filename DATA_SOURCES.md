@@ -6,3 +6,5 @@
 - **Attribution:** the report credits the complete research team. Original survey and platform material retain their source attribution. No blanket license is asserted over third-party source material.
 
 `reproduction/manifest.json` records the source reproduction package's file hashes. It applies to that folder's original files, not the additional portfolio README, selected figures, or report.
+
+The SQL example imports the same public records, fixed classification reference, genre definitions, and survey percentages. Its analytical schema was adapted for portfolio reproduction on 11 December 2026; it is not a raw/review database export. It introduces no additional observations or individual survey responses.

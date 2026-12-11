@@ -1,0 +1,90 @@
+{
+  "verified_at": "2026-12-11T03:01:47.828433+00:00",
+  "verified": true,
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "classification_version": "2026-12-10-evidence-v1",
+  "counts": {
+    "works": 3170,
+    "categories": 8,
+    "memberships": 2942,
+    "classified": 2120,
+    "unidentified": 1050
+  },
+  "input_sha256": {
+    "reproduction/all_records.csv": "561b952edb1059536c1702ca09185440b3d286c0d3610e69a5d93722664279c0",
+    "reproduction/reference/classification.csv": "a0dc45d4ed8dcef42c125d7131b0e1fddbd5769c2f332472c1681f26987671cb",
+    "reproduction/classification_rules.json": "d7c7eddcc108a4aa0420b055083b238d389b24f69a4d2865dc4272c97fee51c0",
+    "reproduction/survey.csv": "1fa1014e0dc8a08551966d2bd14376f982b19b7359339e8d42c9a1f359911878",
+    "reproduction/reference/统一口径题材指标.csv": "c378fb4116b114f6e5626d270fa54b7a1539fb22afbd54b5fdf4a1664e4f2ce7"
+  },
+  "query_results": [
+    {
+      "query": 1,
+      "rows": 1
+    },
+    {
+      "query": 2,
+      "rows": 6
+    },
+    {
+      "query": 3,
+      "rows": 8
+    },
+    {
+      "query": 4,
+      "rows": 10
+    },
+    {
+      "query": 5,
+      "rows": 24
+    },
+    {
+      "query": 6,
+      "rows": 23
+    },
+    {
+      "query": 7,
+      "rows": 1
+    },
+    {
+      "query": 8,
+      "rows": 1
+    }
+  ],
+  "genre_checks": [
+    {
+      "category_id": "C01",
+      "count_total_mean_median_survey": "matched"
+    },
+    {
+      "category_id": "C03",
+      "count_total_mean_median_survey": "matched"
+    },
+    {
+      "category_id": "C04",
+      "count_total_mean_median_survey": "matched"
+    },
+    {
+      "category_id": "C05",
+      "count_total_mean_median_survey": "matched"
+    },
+    {
+      "category_id": "C06",
+      "count_total_mean_median_survey": "matched"
+    },
+    {
+      "category_id": "C07",
+      "count_total_mean_median_survey": "matched"
+    },
+    {
+      "category_id": "C08",
+      "count_total_mean_median_survey": "matched"
+    },
+    {
+      "category_id": "C10",
+      "count_total_mean_median_survey": "matched"
+    }
+  ],
+  "constraints": "duplicate membership, missing work/category, negative heat rejected; rollback verified"
+}

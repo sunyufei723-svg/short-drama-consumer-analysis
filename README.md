@@ -1,8 +1,8 @@
-# Short-Form Drama Consumer Preferences and Platform Popularity
+# Short-Form Drama Consumer Research: SQL and Data Analysis
 
-Data analysis portfolio project led by **Yufei Sun (孙宇飞)**. This repository compares publicly reported genre preferences with displayed popularity scores for short-form dramas. It includes the report, selected figures, structured inputs, and a self-contained numerical reproduction workflow.
+Data analysis portfolio project led by **Yufei Sun (孙宇飞)**. This repository compares publicly reported genre preferences with displayed popularity scores for short-form dramas. It includes a runnable SQL schema and representative analytical queries, the report, selected figures, structured inputs, and a self-contained numerical reproduction workflow.
 
-**项目概览：** 结合CSM公开调查与红果六个完整上新日的作品记录，在统一题材分类下比较喜欢、自报常看、累计展示热度与单剧中位数，评估排序关联与稳定性。
+**项目概览：** 将关系数据库设计与消费者行为分析整合展示，提供可运行的SQL建表、查询和核验示例；结合CSM公开调查与红果六个完整上新日的作品记录，在统一题材分类下比较喜欢、自报常看、累计展示热度与单剧中位数，评估排序关联与稳定性。
 
 ## At a glance
 
@@ -11,8 +11,8 @@ Data analysis portfolio project led by **Yufei Sun (孙宇飞)**. This repositor
 | Platform sample | 3,170 title records from six release dates: 20 and 22–26 November 2026 |
 | Classification | Eight non-exclusive genres; 2,120 records identified in at least one genre; 1,050 retained as unidentified |
 | Statistical methods | Spearman and Kendall correlations, 40,320 exact permutations, Holm correction, 20,000 release-date-stratified bootstrap resamples, and leave-one-date/genre-out checks |
-| Tools | Python, NumPy, SciPy; optional pandas and matplotlib for figures |
-| My role | Team lead; data preparation, statistical analysis, and reproducible workflow development |
+| Tools | SQL / SQLite, Python, NumPy, SciPy; optional pandas and matplotlib for figures |
+| My role | Team lead; database design, data preparation, statistical analysis, and reproducible workflow development |
 
 ## Key findings
 
@@ -21,6 +21,16 @@ Data analysis portfolio project led by **Yufei Sun (孙宇飞)**. This repositor
 - Aggregate popularity and typical-title performance answer different questions. Category size, classification evidence, and rank uncertainty matter when interpreting a genre's apparent performance.
 
 The rank tests use eight genres as the comparison units, not 3,170 independent survey respondents. Platform popularity is a displayed score, not viewer counts or a forecast of commercial success. Resampling evaluates composition sensitivity within this observed sample.
+
+## SQL database and query examples
+
+The [SQL walkthrough](sql/README.md) includes [table definitions and views](sql/schema.sql), [eight representative queries](sql/queries.sql), and a standard-library-only loader:
+
+```bash
+python scripts/build_sql_demo.py --verify
+```
+
+It builds a normalized SQLite snapshot from the existing public inputs and verifies genre counts, totals, means, and medians against the published results. Examples cover composite keys and foreign keys, many-to-many relationships, joins, aggregation, anti-joins, window functions, index usage, and transaction rollback. This is a public analytical adaptation of the source project's database design; raw collection and manual review databases are not included. [Verified run](verification/sql-demo-2026-12-11.json).
 
 ## Selected figures
 
@@ -52,6 +62,9 @@ The workflow reclassifies the structured inputs, recomputes the statistics and b
 ## Repository structure
 
 ```text
+sql/               Analytical schema, views, queries, and walkthrough
+scripts/           SQLite loader and verification
+verification/      Numerical and SQL verification records
 figures/           Selected report figures for quick review
 reports/           Complete research report
 reproduction/      Standalone code, structured inputs, rules, and reference tables
