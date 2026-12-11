@@ -1,0 +1,64 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "records": 3170,
+  "classified": 2120,
+  "seed": 20261210,
+  "bootstrap_repetitions": 20000,
+  "verification": [
+    {
+      "file": "classification.csv",
+      "rows": 3170,
+      "matched": true
+    },
+    {
+      "file": "统一口径题材指标.csv",
+      "rows": 8,
+      "matched": true
+    },
+    {
+      "file": "论文中位数成对差值区间.csv",
+      "rows": 28,
+      "matched": true
+    },
+    {
+      "file": "论文中位热度重抽样区间.csv",
+      "rows": 8,
+      "matched": true
+    },
+    {
+      "file": "论文主检验.csv",
+      "rows": 2,
+      "matched": true
+    },
+    {
+      "file": "论文累计排序逐类诊断.csv",
+      "rows": 8,
+      "matched": true
+    },
+    {
+      "file": "论文逐日留一摘要.csv",
+      "rows": 6,
+      "matched": true
+    },
+    {
+      "file": "论文逐日留一题材指标.csv",
+      "rows": 48,
+      "matched": true
+    },
+    {
+      "file": "调查喜欢与常看检验.csv",
+      "rows": 1,
+      "matched": true
+    }
+  ],
+  "inputs_sha256": {
+    "all_records.csv": "561b952edb1059536c1702ca09185440b3d286c0d3610e69a5d93722664279c0",
+    "survey.csv": "1fa1014e0dc8a08551966d2bd14376f982b19b7359339e8d42c9a1f359911878",
+    "classification_rules.json": "d7c7eddcc108a4aa0420b055083b238d389b24f69a4d2865dc4272c97fee51c0"
+  },
+  "verified_date": "2026-12-11",
+  "status": "passed",
+  "mode": "fresh run of the standalone reproduction package"
+}

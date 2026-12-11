@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-10",
+  "sample_n": 3170,
+  "classified_n": 2120,
+  "bootstrap_repetitions": 20000,
+  "seed": 20261210,
+  "files_sha256": {
+    "all_records.csv": "561b952edb1059536c1702ca09185440b3d286c0d3610e69a5d93722664279c0",
+    "classification_rules.json": "d7c7eddcc108a4aa0420b055083b238d389b24f69a4d2865dc4272c97fee51c0",
+    "classified_2120.csv": "ad941ad71774f6cac9fd83ca89e11172506e2b8a6f84fed8ddb3285bb049dea3",
+    "plot_figures.py": "fc5827f4fd7d40de95e5206a48d8c06ca6c2b129de6e80aad61ad958c166196e",
+    "README.md": "be5462ec42b94ab56cf8911718930a5b51b0f90a92c1c869312d1fb0217b4ae8",
+    "reproduce.py": "5d3d5552473bb7e858007fa58b92ab6cc20e335a9197c2dca09bd4feb114262b",
+    "requirements.txt": "60ab484a51faab264e096a6a1794c11c3a520a1a598bae6a36abd38262df4d85",
+    "requirements_figures.txt": "b9fb489fa736efce2d8266029d06ff1627a31bdf55ef0ea66f1f10177dd6373b",
+    "survey.csv": "1fa1014e0dc8a08551966d2bd14376f982b19b7359339e8d42c9a1f359911878",
+    "reference/classification.csv": "a0dc45d4ed8dcef42c125d7131b0e1fddbd5769c2f332472c1681f26987671cb",
+    "reference/统一口径题材指标.csv": "c378fb4116b114f6e5626d270fa54b7a1539fb22afbd54b5fdf4a1664e4f2ce7",
+    "reference/论文中位数成对差值区间.csv": "491843af6f83599090251d4957590b3f7a9865bcdd2f33e3165e36e1062ec807",
+    "reference/论文中位热度重抽样区间.csv": "0abdfb54c35dddf3e824625a74e3db854913bc405bce07b9c212fd36847c342c",
+    "reference/论文主检验.csv": "9146be411696aa2a1af0f70bba23f3cff5b464823be739343eaddbb1e62be7e1",
+    "reference/论文累计排序逐类诊断.csv": "cb5b21ca4f9287aa66ffa802a24d2ffbb38f63f7395034e5fc34b36cf313d11f",
+    "reference/论文逐日留一摘要.csv": "49aa0c2cba3b5aa928380823f736809283a97d4c4bb15dbc475657d0a74f7a5e",
+    "reference/论文逐日留一题材指标.csv": "d08e55ed4cec43d0d2a39d3dc9e4b01a6201bce9c13027ed7db529f9161b38c9",
+    "reference/调查喜欢与常看检验.csv": "2e6623c0b0993cc01bc5a716ff610d1867ad0c80cede3bb70c4ad9ba5641f145"
+  }
+}
